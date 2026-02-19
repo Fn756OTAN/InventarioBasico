@@ -1,0 +1,13 @@
+<p>Agregar Producto!</p>
+
+<input type="text" placeholder="nombre" [(ngModel)] ="name">
+
+<input type="number" placeholder="Precio" [(ngModel)]="price">
+
+<div *ngIf="name.trim() === '' "> 
+    El nombre no puede esta vacio;
+</div>
+
+<div *ngIf="price <= 0">
+  ⚠️ El precio debe ser mayor a 0
+</div>
